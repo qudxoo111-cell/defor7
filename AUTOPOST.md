@@ -1,21 +1,21 @@
-# 화덕 블로그 자동 게시 규칙 (매일 5개)
+# 화덕 블로그 자동 게시 규칙 (매일 2개)
 
 이 저장소는 www.de-for7.com (한결 화덕의진심) 입니다. GitHub Pages 로 main 브랜치가 바로 공개됩니다.
 매일 실행되는 작업은 이 파일을 그대로 따릅니다.
 
 ## 순서
-1. `content/topics.json` 에서 `"status": "todo"` 인 주제를 위에서부터 5개 고릅니다.
+1. `content/topics.json` 에서 `"status": "todo"` 인 주제를 위에서부터 2개 고릅니다.
    - todo 가 10개 미만이면, 겹치지 않는 새 주제를 `content/facts.md` 범위 안에서 20개 만들어 끝에 추가합니다.
 2. 주제마다 글 1개를 `content/posts/YYYY-MM-DD-<slug>.json` 으로 씁니다 (날짜 = 오늘, 한국시간).
 3. 쓴 주제는 `"status": "done"` 과 `"slug"` 를 기록합니다.
 4. `python3 tools/build.py` 실행. 오류가 나면 고쳐서 다시 실행합니다.
-5. 커밋 메시지 `블로그 글 5개 (YYYY-MM-DD)` 로 main 에 커밋하고 push 합니다.
+5. 커밋 메시지 `블로그 글 2개 (YYYY-MM-DD)` 로 main 에 커밋하고 push 합니다.
 
 ## 글 파일 형식 (JSON)
 ```json
 {
  "slug": "영문-소문자-하이픈",          // 기존 글과 겹치지 않게
- "order": 5,                           // 같은 날 글 사이 순서(5가 맨 위)
+ "order": 2,                           // 같은 날 글 사이 순서(큰 숫자가 맨 위)
  "date": "YYYY-MM-DD",
  "category": "피자화덕|생선화덕|제작과정|외장마감|설치가이드|운영관리|창업정보|시공사례",
  "title": "검색어가 앞쪽에 오는 제목 (25~40자)",
