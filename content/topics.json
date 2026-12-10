@@ -40,7 +40,8 @@
  {
   "category": "피자화덕",
   "topic": "카페·베이커리에서 피자화덕을 들일 때 생각할 것",
-  "status": "todo"
+  "status": "done",
+  "slug": "pizza-oven-for-cafe-bakery"
  },
  {
   "category": "피자화덕",
@@ -62,7 +63,8 @@
  {
   "category": "제작과정",
   "topic": "내열몰탈 돔 성형 과정 자세히 보기",
-  "status": "todo"
+  "status": "done",
+  "slug": "refractory-mortar-dome-forming"
  },
  {
   "category": "제작과정",
@@ -83,7 +85,8 @@
  {
   "category": "제작과정",
   "topic": "화덕 앞 스테인리스 작업대, 어떻게 만드나",
-  "status": "todo"
+  "status": "done",
+  "slug": "stainless-worktop-for-oven"
  },
  {
   "category": "제작과정",
@@ -103,7 +106,8 @@
  {
   "category": "생선화덕",
   "topic": "생선화덕 3호(24마리)가 생선구이집에서 인기 있는 이유",
-  "status": "todo"
+  "status": "done",
+  "slug": "fish-oven-no3-24"
  },
  {
   "category": "생선화덕",
@@ -131,7 +135,8 @@
  {
   "category": "생선화덕",
   "topic": "생선구이기 그릴봉 탈착식 스테인리스, 청소가 쉬운 구조",
-  "status": "todo"
+  "status": "done",
+  "slug": "fish-grill-removable-grill-bars"
  },
  {
   "category": "생선화덕",
@@ -175,7 +180,8 @@
  {
   "category": "외장마감",
   "topic": "매장 로고를 화덕에 새기는 레터링 마감",
-  "status": "todo"
+  "status": "done",
+  "slug": "logo-lettering-oven"
  },
  {
   "category": "외장마감",
@@ -185,7 +191,8 @@
  {
   "category": "외장마감",
   "topic": "화이트 모자이크 화덕과 밝은 매장 인테리어",
-  "status": "todo"
+  "status": "done",
+  "slug": "case-white-crackle-mosaic-oven"
  },
  {
   "category": "외장마감",
@@ -201,7 +208,8 @@
  {
   "category": "설치가이드",
   "topic": "화덕 덕트 배기 1/4마력 기준 이해하기",
-  "status": "todo"
+  "status": "done",
+  "slug": "oven-duct-exhaust-basics"
  },
  {
   "category": "설치가이드",
@@ -253,7 +261,8 @@
  {
   "category": "운영관리",
   "topic": "화덕 주변 작업 동선 짜기: 반죽대·토핑·서빙",
-  "status": "todo"
+  "status": "done",
+  "slug": "oven-kitchen-workflow"
  },
  {
   "category": "운영관리",
@@ -278,7 +287,8 @@
  {
   "category": "창업정보",
   "topic": "리모델링 매장에 화덕 추가하기",
-  "status": "todo"
+  "status": "done",
+  "slug": "add-oven-to-existing-store"
  },
  {
   "category": "창업정보",
@@ -300,7 +310,8 @@
  {
   "category": "시공사례",
   "topic": "화이트 크랙 모자이크 피자화덕 사례",
-  "status": "todo"
+  "status": "done",
+  "slug": "case-white-crackle-mosaic-oven"
  },
  {
   "category": "시공사례",
