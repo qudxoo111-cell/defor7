@@ -24,7 +24,8 @@
  {
   "category": "피자화덕",
   "topic": "피자화덕 4호(4판) 대형 매장 운영 포인트",
-  "status": "todo"
+  "status": "done",
+  "slug": "pizza-oven-no4-large-store"
  },
  {
   "category": "피자화덕",
@@ -75,7 +76,8 @@
  {
   "category": "제작과정",
   "topic": "화덕 본체 철판 가공부터 내화보드 시공까지",
-  "status": "todo"
+  "status": "done",
+  "slug": "oven-body-steel-to-fireboard"
  },
  {
   "category": "제작과정",
@@ -102,7 +104,8 @@
  {
   "category": "생선화덕",
   "topic": "생선화덕 1호(12마리) 규격과 맞는 매장",
-  "status": "todo"
+  "status": "done",
+  "slug": "fish-oven-no1-12-fish"
  },
  {
   "category": "생선화덕",
@@ -198,7 +201,8 @@
  {
   "category": "외장마감",
   "topic": "화덕 외장과 매장 벽·바닥 색 맞추기",
-  "status": "todo"
+  "status": "done",
+  "slug": "oven-color-wall-floor-match"
  },
  {
   "category": "설치가이드",
@@ -242,7 +246,8 @@
  {
   "category": "설치가이드",
   "topic": "지방 매장도 가능한 전국 방문 설치 진행 방식",
-  "status": "todo"
+  "status": "done",
+  "slug": "nationwide-oven-installation-process"
  },
  {
   "category": "운영관리",
@@ -273,7 +278,8 @@
  {
   "category": "창업정보",
   "topic": "피자집 창업 체크리스트: 화덕부터 메뉴까지",
-  "status": "todo"
+  "status": "done",
+  "slug": "pizza-shop-startup-checklist"
  },
  {
   "category": "창업정보",
@@ -323,7 +329,8 @@
  {
   "category": "시공사례",
   "topic": "원형 받침대 베이지 모자이크 화덕 사례",
-  "status": "todo"
+  "status": "done",
+  "slug": "case-beige-mosaic-round-stand"
  },
  {
   "category": "시공사례",
