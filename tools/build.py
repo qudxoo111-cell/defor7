@@ -6,7 +6,7 @@ sitemap.xml, rss.xml, robots.txt, 그리고 index.html 의 최신글 영역.
 
 사용법:  python3 tools/build.py        (저장소 루트에서 실행)
 """
-import json, html, re, sys, pathlib, datetime
+import json, html, os, re, sys, pathlib, datetime
 from email.utils import format_datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -16,6 +16,8 @@ PHONE = "010-6481-0856"
 KAKAO = "https://open.kakao.com/o/s9nDKwwi"
 NAVER_BLOG = "https://blog.naver.com/sippi"
 KST = datetime.timezone(datetime.timedelta(hours=9))
+
+TODAY = os.environ.get("POST_DATE") or datetime.datetime.now(KST).date().isoformat()
 
 REQUIRED = ["slug", "title", "date", "description", "category", "image", "image_alt", "body"]
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,80}$")
@@ -43,6 +45,9 @@ def load_posts():
             sys.exit(f"{f.name}: 본문에 가격이 들어 있습니다. 가격은 쓰지 않습니다.")
         seen.add(p["slug"])
         p.setdefault("tags", [])
+        # 날짜가 미래인 글은 그날(한국시간) 자동 실행 때 공개됩니다 (예약 게시)
+        if p["date"] > TODAY:
+            continue
         posts.append(p)
     posts.sort(key=lambda p: (p["date"], p.get("order", 0), p["slug"]), reverse=True)
     return posts

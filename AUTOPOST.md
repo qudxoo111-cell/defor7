@@ -8,7 +8,8 @@
    - todo 가 10개 미만이면, 겹치지 않는 새 주제를 `content/facts.md` 범위 안에서 20개 만들어 끝에 추가합니다.
 2. 주제마다 글 1개를 `content/posts/YYYY-MM-DD-<slug>.json` 으로 씁니다 (날짜 = 오늘, 한국시간).
 3. 쓴 주제는 `"status": "done"` 과 `"slug"` 를 기록합니다.
-4. `python3 tools/build.py` 실행. 오류가 나면 고쳐서 다시 실행합니다.
+   - **예약 게시**: `date` 를 앞으로의 날짜로 적으면 GitHub 가 그날 새벽~오전에 자동으로 공개합니다. 관련 글 링크는 그 날짜까지 공개되는 글만 겁니다.
+4. `python3 tools/build.py` 실행 (예약 글까지 검사하려면 앞에 `POST_DATE=마지막날짜` 를 붙여 복사본에서 실행). 오류가 나면 고쳐서 다시 실행합니다.
 5. 커밋 메시지 `블로그 글 N개 (YYYY-MM-DD)` 로 main 에 커밋하고 push 합니다.
 
 ## 글 파일 형식 (JSON)
