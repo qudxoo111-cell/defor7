@@ -347,10 +347,10 @@ input[type=file]{background:#fffaf2;border:1px dashed #baa27b}
     <span class="admin-close" onclick="closeAdmin()">×</span>
     <h2>관리자 모드</h2>
     <div id="loginBox">
-      <label>비밀번호<input id="adminPw" type="password" placeholder="관리자 비밀번호"></label>
-      <button class="btn dark" onclick="adminLogin()">접속</button>
+      <button class="btn dark" onclick="adminLogin()">구글 계정으로 로그인</button>
     </div>
     <div id="adminPanel" style="display:none">
+      <button class="btn dark" onclick="adminLogout()">로그아웃</button>
       <div class="admin-grid">
         <section>
           <h3>상담글 확인</h3>
@@ -379,6 +379,7 @@ input[type=file]{background:#fffaf2;border:1px dashed #baa27b}
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-storage-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
 <script>
 const firebaseConfig={
   apiKey:"AIzaSyA51xW8UXEsaL8GGzHVQSO3EY004oeenAo",
@@ -388,17 +389,17 @@ const firebaseConfig={
   messagingSenderId:"476337553006",
   appId:"1:476337553006:web:bf1a5a0fb23b8eb885b07f"
 };
-let db=null, storage=null;
+let db=null, storage=null, auth=null;
 try{
   firebase.initializeApp(firebaseConfig);
   db=firebase.firestore();
   storage=firebase.storage();
+  auth=firebase.auth();
 }catch(e){console.error('Firebase 연결 실패',e)}
 
 const CASE_COL='hwadeok_cases';
 const CONSULT_COL='hwadeok_consults';
 const BLOG_COL='hwadeok_blogs';
-const ADMIN_PASSWORD='5420';
 const KAKAO_URL='https://open.kakao.com/o/s9nDKwwi';
 let casesCache=[];
 let lightboxPhotos=[];
@@ -410,14 +411,34 @@ const BLOG_PAGE_SIZE=3;
 
 function goHome(){location.hash='home';window.scrollTo({top:0,behavior:'smooth'})}
 function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('active')}
-function openAdmin(){document.getElementById('admin').classList.add('active');renderAdmin()}
+function openAdmin(){document.getElementById('admin').classList.add('active');if(adminReady)renderAdmin();else if(auth&&auth.currentUser)adminLogin()}
 function closeAdmin(){document.getElementById('admin').classList.remove('active')}
-function adminLogin(){
-  if(document.getElementById('adminPw').value!==ADMIN_PASSWORD){alert('비밀번호가 틀렸습니다.');return}
+let adminReady=false;
+async function adminLogin(){
+  if(!auth){alert('로그인 연결에 실패했습니다. 새로고침 후 다시 시도해주세요.');return}
+  try{
+    if(!auth.currentUser)await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());
+    await enterAdmin();
+  }catch(e){
+    console.error(e);
+    if(e.code==='auth/popup-closed-by-user'||e.code==='auth/cancelled-popup-request')return;
+    if(e.code==='auth/popup-blocked'){alert('팝업이 차단되었습니다. 이 사이트의 팝업을 허용한 뒤 다시 눌러주세요.');return}
+    alert('로그인하지 못했습니다. 크롬이나 사파리에서 다시 시도해주세요. ('+(e.code||e.message)+')');
+  }
+}
+/* 실제 권한은 Firebase 규칙이 확인합니다. 여기서는 상담 내역을 읽을 수 있는 계정인지만 봅니다. */
+async function enterAdmin(){
+  try{await db.collection(CONSULT_COL).orderBy('createdAt','desc').limit(1).get({source:'server'})}
+  catch(e){
+    if(e.code==='permission-denied'){await auth.signOut();alert('관리자 계정이 아닙니다. 대표 구글 계정으로 로그인해주세요.');return}
+    throw e;
+  }
+  adminReady=true;
   document.getElementById('loginBox').style.display='none';
   document.getElementById('adminPanel').style.display='block';
   renderAdmin();
 }
+async function adminLogout(){adminReady=false;if(auth)await auth.signOut();location.reload()}
 function esc(s){return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
 function safeFileName(name){
   const ext=(name||'image.jpg').split('.').pop().toLowerCase().replace(/[^a-z0-9]/g,'') || 'jpg';
