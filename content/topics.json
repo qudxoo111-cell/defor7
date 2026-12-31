@@ -1,5 +1,60 @@
 [
  {
+  "category": "화덕상식",
+  "topic": "화덕 가스비, 어떻게 계산할까 (소비열량과 사용 시간으로 보는 방법)",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "가스 화덕 연료를 아끼는 운영 습관",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "장작 화덕과 가스 화덕, 맛 차이가 정말 있을까",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "화덕 피자가 바삭하고 쫄깃한 이유",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "생선을 화덕에 구우면 맛이 다른 이유",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "이탈리아 나폴리의 화덕 피자집은 어떻게 운영될까",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "미국·일본의 화덕 피자 문화",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "해외 레스토랑의 오픈 주방 화덕 사례",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "세계의 유명 화덕 메이커와 특징 (이탈리아편)",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "세계의 유명 화덕 메이커와 특징 (미국편)",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "수입 화덕과 국내 제작 화덕, 고를 때 비교할 점",
+  "status": "todo"
+ },
+ {
   "category": "피자화덕",
   "topic": "장작 피자화덕과 가스 피자화덕, 우리 매장엔 무엇이 맞을까",
   "status": "done",
@@ -335,6 +390,93 @@
  {
   "category": "시공사례",
   "topic": "장작 벽돌 화덕과 첫 피자 사례",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "화덕의 역사: 움집 화덕자리부터 나폴리 피자까지",
+  "status": "done",
+  "slug": "history-of-wood-fired-oven"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "내화벽돌이란? SK32·SK34 뜻과 화덕에서의 역할",
+  "status": "done",
+  "slug": "what-is-refractory-brick"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "화덕과 가마, 벽난로는 어떻게 다를까",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "탄두르·피자화덕·생선화덕, 나라마다 다른 화덕",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "내화몰탈과 일반 시멘트의 차이",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "세라믹 화이버는 어떤 재료일까",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "축열과 단열, 화덕에서 헷갈리는 두 말",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "나폴리 피자 협회 규정으로 본 화덕",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "참나무·과일나무 장작의 차이",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "온돌과 부뚜막, 우리 조상의 불 쓰는 지혜",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "폼페이 빵집에서 배우는 주방 동선",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "복사열·대류열·전도열, 화덕이 피자를 굽는 원리",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "화덕 표면 온도와 공기 온도는 왜 다를까",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "대리석·타일·모자이크의 역사와 화덕 마감",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "연통이 연기를 빨아올리는 원리",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "원적외선은 정말 특별할까",
+  "status": "todo"
+ },
+ {
+  "category": "화덕상식",
+  "topic": "벽돌 화덕과 철판 본체 화덕의 구조 비교",
   "status": "todo"
  }
 ]
