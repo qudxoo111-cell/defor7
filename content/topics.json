@@ -63,7 +63,8 @@
  {
   "category": "피자화덕",
   "topic": "피자화덕 1호(1판) 화덕이 맞는 매장 유형",
-  "status": "todo"
+  "status": "done",
+  "slug": "pizza-oven-no1-one-pizza"
  },
  {
   "category": "피자화덕",
@@ -74,7 +75,8 @@
  {
   "category": "피자화덕",
   "topic": "피자화덕 3호(3판) 피자 전문점에 많이 쓰는 이유",
-  "status": "todo"
+  "status": "done",
+  "slug": "pizza-oven-no3-weekend-orders"
  },
  {
   "category": "피자화덕",
@@ -154,7 +156,8 @@
  {
   "category": "제작과정",
   "topic": "화덕 설계 스케치에서 완성까지",
-  "status": "todo"
+  "status": "done",
+  "slug": "oven-design-sketch-to-finish"
  },
  {
   "category": "생선화덕",
@@ -171,7 +174,8 @@
  {
   "category": "생선화덕",
   "topic": "생선화덕 5호(32마리) 대형 매장 운영",
-  "status": "todo"
+  "status": "done",
+  "slug": "fish-oven-no5-32-large-kitchen"
  },
  {
   "category": "생선화덕",
@@ -206,7 +210,8 @@
  {
   "category": "생선화덕",
   "topic": "레드 타일 생선구이기 외장 마감 사례",
-  "status": "todo"
+  "status": "done",
+  "slug": "red-tile-fish-grill-finish"
  },
  {
   "category": "생선화덕",
@@ -223,12 +228,14 @@
  {
   "category": "외장마감",
   "topic": "레드 타일 화덕이 이탈리안 레스토랑에 어울리는 이유",
-  "status": "todo"
+  "status": "done",
+  "slug": "red-tile-oven-italian-restaurant"
  },
  {
   "category": "외장마감",
   "topic": "블랙 타일 화덕, 모던한 매장에 맞추는 법",
-  "status": "todo"
+  "status": "done",
+  "slug": "black-tile-oven-modern-store"
  },
  {
   "category": "외장마감",
@@ -274,7 +281,8 @@
  {
   "category": "설치가이드",
   "topic": "화덕 연통 200mm 직관 연결과 경로 잡기",
-  "status": "todo"
+  "status": "done",
+  "slug": "oven-flue-200mm-route"
  },
  {
   "category": "설치가이드",
@@ -361,7 +369,8 @@
  {
   "category": "시공사례",
   "topic": "석재 마감 가스 화덕 창가 설치 사례",
-  "status": "todo"
+  "status": "done",
+  "slug": "case-stone-gas-oven-window"
  },
  {
   "category": "시공사례",
